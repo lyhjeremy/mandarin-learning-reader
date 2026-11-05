@@ -40,6 +40,8 @@ accuracy : 75%   auto_advance=False
 Python 3.9 or newer, on macOS, Windows or Linux:
 
 ```bash
+git clone https://github.com/lyhjeremy/mandarin-learning-reader && cd mandarin-learning-reader
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
 python3 mandarin_learner_gui_v2.py   # modern player (recommended)
